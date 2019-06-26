@@ -1,1 +1,1 @@
-Welcome to the elastic-lorebook wiki!
+# Elastic Lorebook
